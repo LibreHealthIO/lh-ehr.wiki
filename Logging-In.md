@@ -16,4 +16,4 @@ http://localhost/openemr/
 
 If unsure of the URL, check with your computer services Administrator.
 
-![Login Page](LibreEHR-login.png)
+![Login Page](images/LibreEHR-login.png)
