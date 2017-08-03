@@ -11,7 +11,7 @@ The 'Alert Time' is the number of minutes before the 'Current Status Time' on th
 
 The 'Color' entry will allow you to select the display color of that status line on the Patient Flow Board screen. If the 'Alert Time' was exceeded the status will appear in this color on the Patient Flow Board Report, giving a visual indicator of a possible problem. 
 
-[[Image:apptstat.png]]                                               [[Image:apptstatcloseup.png]]
+[[Image:apptstat.PNG]]                                               [[Image:apptstatcloseup.png]]
 <center>'''Figure 1'''</center>
 
 After making any changes to this list remember to select 'Save' located at the bottom of the page.
