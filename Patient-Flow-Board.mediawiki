@@ -29,26 +29,6 @@ After making any changes to this list remember to select 'Save' located at the b
 [[Image:save.png]]
 
 
-
-
-
-
-
-
-== <center>'''Remove Bottom Pane Set-Up'''</center> ==
-Optional:
-
-To set 'Remove Bottom Pane' as your default selection . Go to Administration=>Globals and check the option "Remove Bottom Pane" (code supplied by ViSolve) this allows the user to disable the bottom pane by default. The 'Main Top Pane Screen' also has an option to select the 'Patient Flow Board' as a top screen. These options can also be set in Preferences under the Miscellaneous tab for each users preference. 
-
-
-[[Image:globalsetup.png]]
-
-<center>'''Figure 3'''</center>
-
-[[Image:save.png]]
-
-After making any changes to the 'Global Settings' remember to select 'Save'.
-
 == <center>'''Patient Flow Board Set-Up'''</center> ==
 Setting up the 'Patient Flow Board' . Go to Administration=>Globals and on the Calendar tab you will see an option for 'Patient Flow Board Timer Interval' . This drop down allows setting the screen refresh rate. Selecting the 'No automatic refresh' will set the screen for manual refresh as seen in Figure 5. The default for this option is 20 seconds. 
 
